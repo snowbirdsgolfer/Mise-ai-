@@ -1,0 +1,9 @@
+{
+  "name": "MISE AI Software",
+  "description": "Comprehensive restaurant management system powered by AI for inventory, scheduling, finance, and operations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
